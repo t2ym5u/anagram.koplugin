@@ -6,6 +6,19 @@ Reconstructed from this repository's git history: each release lists the
 feature and fix commits it carried. Version bumps, screenshot additions
 and CI syncs are left out.
 
+## [1.7.3] - 2026-12-09
+
+### Fixed
+- A timed round no longer ends on wake-up: the time the reader sleeps is not
+  counted (game-common 1.23.0 pauses the clock).
+
+### Changed
+- Picks up game-common 1.23.0: timers and play time stop while the reader
+  sleeps, and a saved game that can no longer be read offers to start a new
+  one instead of keeping the game from opening.
+- Each second only the clock is repainted, not the whole screen (less work
+  for the reader's single core).
+
 ## [1.7.2] - 2026-12-09
 
 ### Changed
